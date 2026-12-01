@@ -818,5 +818,25 @@
     "gal_pair": 44.0,
     "beet_lbs": 475,
     "date": "2026-11-30"
+  },
+  {
+    "tractor_name": "4M3 Concrete",
+    "slug": "4m3-concrete-counterweight-ballast-calculator",
+    "title": "4M3 Concrete Rear Ballast Box, Tire Liquid & Counterweight Calculator (2026)",
+    "description": "Calculate exact 3-point hitch ballast box weight (860 lbs / 10 bags concrete), 75% rear tire liquid fill (44.0 gal = 475 lbs Beet Juice), and 700-lb pallet fork capacity for 4M3 Concrete.",
+    "box_lbs": 860,
+    "gal_pair": 44.0,
+    "beet_lbs": 475,
+    "date": "2026-12-01"
+  },
+  {
+    "tractor_name": "2,800-Lb Heavy Utility Loader with 17.5L-24 / 16.9-24 R4 Tires",
+    "slug": "2800-lb-heavy-utility-loader-with-175l-24-169-24-r4-tires-counterweight-ballast-calculator",
+    "title": "2,800-Lb Heavy Utility Loader with 17.5L-24 / 16.9-24 R4 Tires Rear Ballast Box, Tire Liquid & Counterweight Calculator (2026)",
+    "description": "Calculate exact 3-point hitch ballast box weight (2,020 lbs / 24 bags concrete), 75% rear tire liquid fill (76.0 gal = 821 lbs Beet Juice), and 1620-lb pallet fork capacity for 2,800-Lb Heavy Utility Loader with 17.5L-24 / 16.9-24 R4 Tires.",
+    "box_lbs": 2020,
+    "gal_pair": 76.0,
+    "beet_lbs": 821,
+    "date": "2026-12-01"
   }
 ]
