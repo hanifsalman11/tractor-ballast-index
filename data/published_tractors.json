@@ -848,5 +848,15 @@
     "gal_pair": 44.0,
     "beet_lbs": 475,
     "date": "2026-12-17"
+  },
+  {
+    "tractor_name": "John Deere Ballast Box Canada",
+    "slug": "john-deere-ballast-box-canada-counterweight-ballast-calculator",
+    "title": "John Deere Ballast Box Canada Rear Ballast Box, Tire Liquid & Counterweight Calculator (2026)",
+    "description": "Calculate exact 3-point hitch ballast box weight (860 lbs / 10 bags concrete), 75% rear tire liquid fill (44.0 gal = 475 lbs Beet Juice), and 700-lb pallet fork capacity for John Deere Ballast Box Canada.",
+    "box_lbs": 860,
+    "gal_pair": 44.0,
+    "beet_lbs": 475,
+    "date": "2026-12-20"
   }
 ]
